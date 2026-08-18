@@ -1,0 +1,3 @@
+Name:Jeneil Vishal Duggal
+Department:MSCIT
+Skills:C++ , Python

@@ -1,0 +1,5 @@
+Name: Jeneil Vishal Duggal
+Enrollment Number: 202612118
+Department: MSCIT
+Favourite Programming Language: Python
+
